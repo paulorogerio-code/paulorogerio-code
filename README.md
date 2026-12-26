@@ -4,7 +4,7 @@ Tecnologia na prática desde 1990, quando abri a Support Operation Systems Ltda,
 
 Não acredito que alguém aprenda a programar, ou a resolver problema, só lendo slide. Minha formação mistura exatas, humanas e gestão: graduação em Inteligência Artificial, licenciatura em Matemática e em Letras (Português/Inglês), além de especialização em Gestão Escolar. Essa mistura me ajuda a olhar para a tecnologia como ferramenta para resolver problema real, não como fim em si mesma.
 
-Hoje sou professor de Desenvolvimento de Sistemas e PAEET na rede estadual de São Paulo, em Guarulhos. Com os alunos do ensino médio técnico, meu foco é prática, com metodologia STEAM: projeto, investigação, código funcionando e explicação do que foi feito. Quero intensificar esse trabalho, inclusive com Arduino e IoT nos próximos projetos. A maior parte do material está em Python, porque é a linguagem que eles aprendem. SQL entra quando o assunto é banco de dados.
+Hoje também atuo pela SOS - Smart OverDrive Solutions, com soluções tecnológicas, software e cibersegurança. Sou professor de Desenvolvimento de Sistemas e PAEET na rede estadual de São Paulo, em Guarulhos. Com os alunos do ensino médio técnico, meu foco é prática, com metodologia STEAM: projeto, investigação, código funcionando e explicação do que foi feito. Quero intensificar esse trabalho, inclusive com Arduino e IoT nos próximos projetos. A maior parte do material está em Python, porque é a linguagem que eles aprendem. SQL entra quando o assunto é banco de dados.
 
 ## O que você encontra aqui
 
